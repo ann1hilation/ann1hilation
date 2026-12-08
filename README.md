@@ -4,10 +4,8 @@
 <p align="center"> $\color{#C83737}{\text{c + h is always allowed ! im often offtab , so whisper to me if i don't reply .}}$
 <p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
 <p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
-
-<p align="center"> <img width="1000" height="197" alt="image" src="https://github.com/user-attachments/assets/53b1ec12-71d3-47db-8778-84c292ffc721" />
   
-<p align="center">  <img width="525" height="475" alt="image" src="https://github.com/user-attachments/assets/dd0e9fe8-f0be-4140-b693-47b76aa2d6a4" />
+<p align="center">  <img width="325" height="275" alt="image" src="https://github.com/user-attachments/assets/dd0e9fe8-f0be-4140-b693-47b76aa2d6a4" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
