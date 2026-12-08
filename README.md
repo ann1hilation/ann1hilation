@@ -5,6 +5,8 @@
 <p align="center"> $\color{#C83737}{\text{c + h is always allowed ! im often offtab , so whisper to me if i don't reply .}}$
 <p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
 <p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
+
+<p align="center"> <img width="1235" height="297" alt="image" src="https://github.com/user-attachments/assets/53b1ec12-71d3-47db-8778-84c292ffc721" />
   
 <p align="center">  <img width="525" height="475" alt="image" src="https://github.com/user-attachments/assets/dd0e9fe8-f0be-4140-b693-47b76aa2d6a4" />
 
@@ -67,6 +69,8 @@
 <p align="center"> <img width="88" height="31" alt="a36" src="https://github.com/user-attachments/assets/3c495625-3213-48ba-99e7-9b859950d873" /> 
 <img width="88" height="31" alt="j1" src="https://github.com/user-attachments/assets/0dde2abc-e668-4887-b5bd-935c66e7e053" />
 <img width="88" height="31" alt="a33" src="https://github.com/user-attachments/assets/da5f8fb4-7e09-49fb-99dd-802075924676" />
+
+<p align="center"> $\color{#5C1919}{\text{i be watching hannibal with my BOOBS out}}$
 
 <p align="center"> <img width="350" height="19" alt="haloplayer" src="https://github.com/user-attachments/assets/e11412fb-c13d-4991-8d50-25ec28d0d737" />
 
