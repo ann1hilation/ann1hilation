@@ -1,4 +1,3 @@
-<p align="center"> <img width="1353" height="1345" alt="image" src="https://github.com/user-attachments/assets/2e8295ac-67aa-44f2-b857-bc56a9ea22e3" />
 
 <p align="center"> $\color{#DC7F7F}{\text{i go by spencer or dean}}$
 <p align="center"> $\color{#D46161}{\text{ he / him }}$
