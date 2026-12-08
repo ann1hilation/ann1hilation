@@ -1,14 +1,10 @@
 <img width="2649" height="1064" alt="image" src="https://github.com/user-attachments/assets/9ec6dbbc-7392-476c-abb2-fe1b051ef1dd" />
 
-                                             ⸝⸝    hello ! my name is spencer .
-                             ⸝⸝ i am bigender ! i change pronouns often but usually prefer he/him .
-                        ⸝⸝ use tonetags with me if you're usually a dry texter , i may get hostile !
-                    ⸝⸝ i often use the wrong humour with people , PLEASE let me know if i make you uncomfy !  
-                                     ⸝⸝   c + h is always allowed ! i'm usually w2i !  
-
-                                          ⸝⸝  hannibal yume ♡ doubles respectfully dni !
-                                         
-                                                 tw for bright down below ^_^
+<p align="center"> $\color{#DC7F7F}{\text{i go by spencer or dean}}$
+<p align="center"> $\color{#D46161}{\text{ he / him }}$
+<p align="center"> $\color{#C83737}{\text{c + h is always allowed ! im often offtab , so whisper to me if i don't reply .}}$
+<p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
+<p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
   
 <p align="center">  <img width="525" height="475" alt="image" src="https://github.com/user-attachments/assets/dd0e9fe8-f0be-4140-b693-47b76aa2d6a4" />
 
