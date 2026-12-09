@@ -35,7 +35,7 @@
 
 <p align="center">$\color{#A42DE2D}{\text{my nominations ! tysm pt-everypony + pt-fandom <3}}$
 <p align="center"> <img width="357" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
-<p align="center"> <img width="638" height="118" alt="image" src="https://github.com/user-attachments/assets/fd61c7ad-d960-4c9c-8e99-5c47eedf52f8" />
+<p align="center"> <img width="638" height="108" alt="image" src="https://github.com/user-attachments/assets/fd61c7ad-d960-4c9c-8e99-5c47eedf52f8" />
 
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
