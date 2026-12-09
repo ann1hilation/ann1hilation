@@ -25,17 +25,17 @@
 <p align="center"> $\color{#C83737}{\text{fandoms such as helluva boss , hazbin hotel , TCOAAL , yandere simulator , ect ...}}$
 <p align="center"> $\color{#D46161}{\text{anyone under 13 or over 20 . i am a minor myself , i don't mind friends of the older age as long as you're not weird .}}$
   
-<p align="center"> $\color{#B9FEEE}{\text{INT INT INT !!!}}$
-<p align="center"> $\color{#77FDDD}{\text{anyone in my main fandoms such as}}$
-<p align="center"> $\color{#77FDDD}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
-<p align="center"> $\color{#5EFDD8}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
+<p align="center"> $\color{#A4F5E1}{\text{INT INT INT !!!}}$
+<p align="center"> $\color{#6CEFCE}{\text{anyone in my main fandoms such as}}$
+<p align="center"> $\color{#43EAC0}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
+<p align="center"> $\color{#1AE6B3}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
 
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
 
 <p align="center">$\color{#A42DE2D}{\text{my nominations ! tysm pt-everypony + pt-fandom <3}}$
 <p align="center"> <img width="357" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
-<p align="center"> <img width="438" height="108" alt="image" src="https://github.com/user-attachments/assets/fd61c7ad-d960-4c9c-8e99-5c47eedf52f8" />
+<p align="center"> <img width="238" height="88" alt="image" src="https://github.com/user-attachments/assets/fd61c7ad-d960-4c9c-8e99-5c47eedf52f8" />
 
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
