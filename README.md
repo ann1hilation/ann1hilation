@@ -29,7 +29,7 @@
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
 
 <p align="center">$\color{#A42DE2D}{\text{my nomination ! tysm @pt-everypony <3}}$
-<p align="center"> <img width="457" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
+<p align="center"> <img width="357" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
 
 
 <p align="center"> <img width="700" height="8" alt="redpingdivider" src="https://github.com/user-attachments/assets/7f684b66-d144-498a-b761-9b87e752cdfb" />
