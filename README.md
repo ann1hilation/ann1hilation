@@ -15,7 +15,7 @@
   </a>
 </p>
                                        
-<p align="center"> <img width="736" height="436" alt="image" src="https://github.com/user-attachments/assets/a7600fd5-bc51-4d85-af0b-a59be65cc263" />
+<p align="center"> this is still a wip dont eat me ik the bottom half looks bad stoppp huhu
 
 
 
@@ -25,6 +25,12 @@
                            ────୨ৎ────    -    current main fandoms :
             ⸝⸝ hannibal , supernatural , house md , fight club , american psycho , project hail mary
                            ────୨ৎ────    -   talk to me in game to find out more !
+
+<p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
+
+<p align="center"> $\color{#A42DE2D}{\text{my nomination ! tysm @pt-everypony <3 }}$
+<p align="center"> <img width="557" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
+
 
 <p align="center"> <img width="700" height="8" alt="redpingdivider" src="https://github.com/user-attachments/assets/7f684b66-d144-498a-b761-9b87e752cdfb" />
 <img width="150" height="20" alt="blinkiesCafe-TH" src="https://github.com/user-attachments/assets/f6a11ffd-5784-4cda-b513-a0aaad3abb84" />
