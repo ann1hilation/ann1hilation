@@ -5,7 +5,7 @@
 <p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
 <p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
   
-<p align="center"> <img width="325" height="285" alt="Untitled140_20261209233406" src="https://github.com/user-attachments/assets/3c619c95-088d-4d9d-99df-a51bcbe25f17" />
+<p align="center"> <img width="325" height="295" alt="Untitled140_20261209233406" src="https://github.com/user-attachments/assets/3c619c95-088d-4d9d-99df-a51bcbe25f17" />
 
 
 
