@@ -7,9 +7,11 @@
   
 <p align="center"> <img width="325" height="295" alt="Untitled140_20261209233406" src="https://github.com/user-attachments/assets/3c619c95-088d-4d9d-99df-a51bcbe25f17" />
 
+-
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}
 
+-
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
