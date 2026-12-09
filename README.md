@@ -17,20 +17,20 @@
                                        
 <p align="center"> this is still a wip dont eat me ik the bottom half looks bad stoppp huhu
 
+<p align="center"> $\color{#802323}{\text{DNI LIST}}$
 
+<p align="center"> $\color{#A42D2D}{\text{basic dni criteria . anti fictkin , yume , or lgbtq ect , bigotry in general}}$
+<p align="center"> $\color{#C83737}{\text{fandoms such as helluva boss , hazbin hotel , TCOAAL , yandere simulator , ect ...}}$
 
-                           ────୨ৎ────    -    quick disclaimer : 
-            ⸝⸝ i'm a minor , 13 - 16 . i do not mind flirting , swearing , or ' dark ' topics / jokes . be yourself !
-            ⸝⸝ i'm willing to be friends with all ages . 18 + makes me a bit uncomfy but if you're super cool ill want to int!
-                           ────୨ৎ────    -    current main fandoms :
-            ⸝⸝ hannibal , supernatural , house md , fight club , american psycho , project hail mary
-                           ────୨ৎ────    -   talk to me in game to find out more !
+<p align="center"> $\color{#A7DCF2}{\text{INT INT INT !!!}}$
+
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
 
 <p align="center">$\color{#A42DE2D}{\text{my nomination ! tysm @pt-everypony <3}}$
 <p align="center"> <img width="357" height="29" alt="image" src="https://github.com/user-attachments/assets/adcb54a4-35c5-4f80-8369-0e36ea940e2f" />
 
+<p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
 
 <p align="center"> <img width="700" height="8" alt="redpingdivider" src="https://github.com/user-attachments/assets/7f684b66-d144-498a-b761-9b87e752cdfb" />
 <img width="150" height="20" alt="blinkiesCafe-TH" src="https://github.com/user-attachments/assets/f6a11ffd-5784-4cda-b513-a0aaad3abb84" />
