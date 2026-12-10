@@ -1,7 +1,7 @@
 
 <p align="center"> $\color{#DC7F7F}{\text{i go by spencer or dean}}$
 <p align="center"> $\color{#D46161}{\text{ he / him }}$
-<p align="center"> $\color{#C83737}{\text{c + h is always allowed & enc ! im often offtab , so whisper to me if i don't reply .}}$
+<p align="center"> $\color{#C83737}{\text{c + h is always allowed and enc ! im often offtab , so whisper to me if i don't reply .}}$
 <p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
 <p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
   
