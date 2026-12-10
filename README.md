@@ -25,6 +25,7 @@
 <p align="center"> $\color{#C83737}{\text{fandoms such as helluva boss , hazbin hotel , TCOAAL , yandere simulator , ect ...}}$
 <p align="center"> $\color{#D46161}{\text{anyone under 13 or over 20 . i am a minor myself , i don't mind friends of the older age as long as you're not weird .}}$
 
+
   
 <p align="center"> $\color{#DC7F7F}{\text{INT INT INT !!!}}$
 <p align="center"> $\color{#D46161}{\text{anyone in my main fandoms such as}}$
