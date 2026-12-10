@@ -30,7 +30,9 @@
 <p align="center"> $\color{#43EAC0}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
 <p align="center"> $\color{#1AE6B3}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
 
-<p align="center"> $\color{#D6D6D6}{\text{blinkies down below , brightness warning !! }}$
+
+<p align="center"> $\color{#ED1212}{\text{blinkies down below , brightness warning !! }}$
+
 
 <p align="center"> $\color{#C83737}{\text{───────────────⊱༺ ♰ ༻⊰───────────────}}$
 
