@@ -1,7 +1,7 @@
 
 <p align="center"> $\color{#DC7F7F}{\text{i go by spencer or dean}}$
 <p align="center"> $\color{#D46161}{\text{ he / him }}$
-<p align="center"> $\color{#C83737}{\text{c + h is always allowed ! im often offtab , so whisper to me if i don't reply .}}$
+<p align="center"> $\color{#C83737}{\text{c + h is always allowed & enc ! im often offtab , so whisper to me if i don't reply .}}$
 <p align="center"> $\color{#A42D2D}{\text{i tease and / or make jokes to show affection . if i go a bit too far please tell me !! i have trouble recognizing it .}}$
 <p align="center"> $\color{#802323}{\text{i'm always up to making new friends !!! if you're in any of my fandoms feel free to interact !}}$
   
@@ -26,10 +26,10 @@
 <p align="center"> $\color{#D46161}{\text{anyone under 13 or over 20 . i am a minor myself , i don't mind friends of the older age as long as you're not weird .}}$
 
   
-<p align="center"> $\color{#A4F5E1}{\text{INT INT INT !!!}}$
-<p align="center"> $\color{#6CEFCE}{\text{anyone in my main fandoms such as}}$
-<p align="center"> $\color{#43EAC0}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
-<p align="center"> $\color{#1AE6B3}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
+<p align="center"> $\color{#DC7F7F}{\text{INT INT INT !!!}}$
+<p align="center"> $\color{#D46161}{\text{anyone in my main fandoms such as}}$
+<p align="center"> $\color{#C83737}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
+<p align="center"> $\color{#A42D2D}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
 
 
 
