@@ -29,7 +29,7 @@
   
 <p align="center"> $\color{#DC7F7F}{\text{INT INT INT !!!}}$
 <p align="center"> $\color{#D46161}{\text{anyone in my main fandoms such as}}$
-<p align="center"> $\color{#C83737}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood !!!}}$
+<p align="center"> $\color{#C83737}{\text{fight club , hannibal , phm , supernatural , house md , brokeback mountain , law and order ; toronto , NCIS origins , and soon to be torchwood + dr who}}$
 <p align="center"> $\color{#A42D2D}{\text{anyone really , i love making friends !! don't be afraid to talk to me unless i have a kind of DNI status in my name !! }}$
 
 <p align="center"> $\color{#420505}{\text{-}}$ 
