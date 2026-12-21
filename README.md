@@ -90,7 +90,7 @@
 <img width="88" height="31" alt="j1" src="https://github.com/user-attachments/assets/0dde2abc-e668-4887-b5bd-935c66e7e053" />
 <img width="88" height="31" alt="a33" src="https://github.com/user-attachments/assets/da5f8fb4-7e09-49fb-99dd-802075924676" />
 
-<p align="center"> $\color{#5C1919}{\text{i be watching hannibal with my BOOBS out}}$
+<p align="center"> $\color{#5C1919}{\text{i be watching hannibal with my BOOBS out /ref }}$
 
 <p align="center"> <img width="350" height="19" alt="haloplayer" src="https://github.com/user-attachments/assets/e11412fb-c13d-4991-8d50-25ec28d0d737" />
 
